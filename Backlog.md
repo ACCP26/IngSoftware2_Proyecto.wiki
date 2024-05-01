@@ -8,7 +8,7 @@ El siguiente backlog presenta las diferentes historias de usuario a desarrollar 
 |2|**[HU002](HU002)**| **Registrar lista de estudiantes** |**13** |X|
 |3|[HU003](HU003)| Crear actividades para el corte|5 ||X
 |4|[HU004](HU004)| Registrar las notas |2 ||X
-|5|[HU007](HU007)| Actualizar nota. |2||X
+|5|[HU007](HU007)| Actualizar nota. |2|||X
 |6|[HU006](HU006)| Eliminar asignaturas. |3||X
 |7|[HU009](HU009)| Actualizar actividades. |2|||X
 |8|[HU008](HU008)| Eliminar estudiante. |3|||X
