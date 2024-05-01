@@ -16,3 +16,6 @@
 **Sprint 1**
 * [Dailys Sprint1](DailysSprint1)
 * [Review Sprint1](ReviewSprint1)
+----
+**Sprint 2**
+* [Dailys Sprint2](DailysSprint2)
