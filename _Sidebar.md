@@ -17,4 +17,5 @@
 * [Dailys Sprint1](DailysSprint1)
 ----
 **Sprint 2**
+* [Plannig Sprint2](PlannigSprint2)
 * [Dailys Sprint2](DailysSprint2)
